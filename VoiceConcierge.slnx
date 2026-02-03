@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VoiceConcierge.Tests/VoiceConcierge.Tests.csproj" />
+  <Project Path="VoiceConcierge/VoiceConcierge.csproj" />
+</Solution>
